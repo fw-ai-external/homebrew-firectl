@@ -2,14 +2,14 @@ class Firectl < Formula
     desc "CLI tool for managing Fireworks deployments"
     homepage "https://readme.fireworks.ai/reference/firectl"
     url "https://storage.googleapis.com/fireworks-public/firectl/stable/linux-amd64.gz"
-    sha256 "d5bd212ca0d814d3c5e6301cc4d6c2ab0926cb85ce5622392e75aa6567b9a9cf" # Linux
+    sha256 "f653293a21b9070465eea4bed2013e1511fff59102b773bf73941ef9e247110c" # Linux
   
     if OS.mac? && Hardware::CPU.intel?
       url "https://storage.googleapis.com/fireworks-public/firectl/stable/darwin-amd64.gz"
-      sha256 "3affc5102196f9c9407526fb5eb5f2b5e27305a7fd22de2856617fe6412d8d53" # Darwin AMD64
+      sha256 "41d661f2df3c70003c3499be968442296d5ce5b8bb9023033b562aee24760a8e" # Darwin AMD64
     elsif OS.mac? && Hardware::CPU.arm?
       url "https://storage.googleapis.com/fireworks-public/firectl/stable/darwin-arm64.gz"
-      sha256 "ac4f6f1d7162e406498bc760ecf198a86535bf779aa4ece5cb63ecf47d5ef2f6" # Darwin ARM64
+      sha256 "26a7aa4b9206b5fd6f489d8c06f04235f5081ee42f49fe908f5cf7a5c12231f7" # Darwin ARM64
     end
   
     def install
